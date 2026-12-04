@@ -1,4 +1,4 @@
-# Karing 免费节点 | 11月27日18.7M/S|免费SSR节点/Clash节点/Shadowrocket节点/V2ray节点/Singbox节点节点推荐，在线Clash机场梯子购买推荐  更新时间 2026-11-27 07:57:39
+# Karing 免费节点 | 12月4日18.1M/S|免费Clash节点/Shadowrocket节点/Singbox节点/V2ray节点/SSR节点节点推荐，在线Clash机场梯子购买推荐  更新时间 2026-12-04 10:08:55
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://karingnode.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://karingnode.github.io/uploads/2026/11/0-20261127.yaml
-- https://karingnode.github.io/uploads/2026/11/1-20261127.yaml
-- https://karingnode.github.io/uploads/2026/11/2-20261127.yaml
-- https://karingnode.github.io/uploads/2026/11/3-20261127.yaml
-- https://karingnode.github.io/uploads/2026/11/4-20261127.yaml
+- https://karingnode.github.io/uploads/2026/12/0-20261204.yaml
+- https://karingnode.github.io/uploads/2026/12/1-20261204.yaml
+- https://karingnode.github.io/uploads/2026/12/2-20261204.yaml
+- https://karingnode.github.io/uploads/2026/12/3-20261204.yaml
+- https://karingnode.github.io/uploads/2026/12/4-20261204.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://karingnode.github.io/uploads/2026/11/0-20261127.txt
-- https://karingnode.github.io/uploads/2026/11/1-20261127.txt
-- https://karingnode.github.io/uploads/2026/11/2-20261127.txt
-- https://karingnode.github.io/uploads/2026/11/3-20261127.txt
-- https://karingnode.github.io/uploads/2026/11/4-20261127.txt
+- https://karingnode.github.io/uploads/2026/12/0-20261204.txt
+- https://karingnode.github.io/uploads/2026/12/1-20261204.txt
+- https://karingnode.github.io/uploads/2026/12/2-20261204.txt
+- https://karingnode.github.io/uploads/2026/12/3-20261204.txt
+- https://karingnode.github.io/uploads/2026/12/4-20261204.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://karingnode.github.io/uploads/2026/11/20261127.json
+- https://karingnode.github.io/uploads/2026/12/20261204.json
 
 ## 更多Clash节点订阅 ：
 
